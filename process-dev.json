@@ -1,0 +1,15 @@
+{
+  "apps": [{
+    "name": "rumors-api",
+    "script": "src/index.js",
+    "watch": ["src", "test"],
+    "interpreter": "./node_modules/.bin/babel-node",
+    "interpreter_args": "--extensions .ts,.js"
+  }, {
+    "name": "rumors-admin-api",
+    "script": "src/adm/index.ts",
+    "watch": ["src/adm"],
+    "interpreter": "./node_modules/.bin/babel-node",
+    "interpreter_args": "--extensions .ts,.js"
+  }]
+}

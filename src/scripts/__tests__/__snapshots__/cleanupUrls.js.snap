@@ -1,0 +1,59 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`should clean up urls 1`] = `
+Array [
+  Object {
+    "_cursor": undefined,
+    "_fields": undefined,
+    "_score": 1,
+    "highlight": undefined,
+    "id": "new-url",
+    "inner_hits": undefined,
+  },
+  Object {
+    "_cursor": undefined,
+    "_fields": undefined,
+    "_score": 1,
+    "highlight": undefined,
+    "id": "url-processed",
+    "inner_hits": undefined,
+    "isReferenced": true,
+  },
+  Object {
+    "_cursor": undefined,
+    "_fields": undefined,
+    "_score": 1,
+    "highlight": undefined,
+    "id": "url-foo",
+    "inner_hits": undefined,
+    "isReferenced": true,
+  },
+  Object {
+    "_cursor": undefined,
+    "_fields": undefined,
+    "_score": 1,
+    "highlight": undefined,
+    "id": "curl-foo",
+    "inner_hits": undefined,
+    "isReferenced": true,
+  },
+  Object {
+    "_cursor": undefined,
+    "_fields": undefined,
+    "_score": 1,
+    "highlight": undefined,
+    "id": "url-bar",
+    "inner_hits": undefined,
+    "isReferenced": true,
+  },
+  Object {
+    "_cursor": undefined,
+    "_fields": undefined,
+    "_score": 1,
+    "highlight": undefined,
+    "id": "curl-bar",
+    "inner_hits": undefined,
+    "isReferenced": true,
+  },
+]
+`;
